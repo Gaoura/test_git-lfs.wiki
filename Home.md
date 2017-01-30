@@ -4,7 +4,7 @@ Welcome to the test_git-lfs wiki!
 
 [[blob/master/g-by-google.png]]
 
-![saaaaa](blob/master/g-by-google.png)
+![](blob/master/g-by-google.png)
 
 --------
 
